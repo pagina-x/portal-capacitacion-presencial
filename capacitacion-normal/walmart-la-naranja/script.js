@@ -377,7 +377,7 @@ function render(){
     card.innerHTML = `
       <div class="hero">
         <div class="hero-badge">🛡️</div>
-        <p class="eyebrow">HOPLON CAPACITACIÓN</p>
+        <p class="eyebrow"> CAPACITACIÓN</p>
         <h2>${s.title}<br>${s.subtitle}</h2>
         <p class="date">${s.body}</p>
       </div>`;
@@ -488,3 +488,4 @@ nextBtn.addEventListener("click",()=>{
 });
 
 render();
+

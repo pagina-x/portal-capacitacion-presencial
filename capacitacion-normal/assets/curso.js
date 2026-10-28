@@ -31,9 +31,9 @@ pages.push(page(5,'Identificación de Personal',`
 
 pages.push(page(6,'Control de Visitas y Proveedores',`
   <div class="cards">
-    <article class="card"><h3>Visitantes — gafete naranja</h3><p><strong>Recepción y espera:</strong> anunciarse y esperar al asociado en la sala.</p><p><strong>Acompañamiento:</strong> el asociado debe recibirlo y acompañarlo hasta su salida.</p><p><strong>Intervención HOPLON:</strong> conducir inmediatamente a Recepción a cualquier visitante sin acompañante.</p></article>
+    <article class="card"><h3>Visitantes — gafete naranja</h3><p><strong>Recepción y espera:</strong> anunciarse y esperar al asociado en la sala.</p><p><strong>Acompañamiento:</strong> el asociado debe recibirlo y acompañarlo hasta su salida.</p><p><strong>Intervención de seguridad:</strong> conducir inmediatamente a Recepción a cualquier visitante sin acompañante.</p></article>
     <article class="card"><h3>Proveedores y vendors — gafete verde</h3><p><strong>Registro:</strong> intercambiar el gafete por identificación oficial de la empresa representada.</p><p><strong>Vendors con correo:</strong> registrar inicio y término de jornada.</p><p><strong>Equipos:</strong> registrar herramientas y equipos de cómputo en el libro de proveedores.</p></article>
-  </div>`,`<div class="double-visual"><div class="rhombus"><img src="${A}personal-hoplon.png" alt="Personal HOPLON"></div><div class="rhombus"><img src="${A}gafetes-visita.png" alt="Colores de gafetes para visitantes y proveedores"></div></div>`));
+  </div>`,`<div class="double-visual"><div class="rhombus"><img src="${A}gafetes-visita.png" alt="Colores de gafetes para visitantes y proveedores"></div></div>`));
 
 pages.push(page(7,'Verificación del Instituto Nacional de Migración',`
   <p>Las visitas del Instituto Nacional de Migración pueden realizarse sin previo aviso. Toda persona que reciba o tenga contacto con sus delegados deberá mostrar una <strong>excelente actitud de cooperación</strong> y brindar un trato de extrema cortesía.</p>
@@ -192,3 +192,4 @@ document.addEventListener('touchend',event=>{
     : courseSections[activeIndex-1];
   if(destination)location.hash=destination.id;
 },{passive:true});
+
